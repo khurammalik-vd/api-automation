@@ -1,13 +1,13 @@
 package Basic;
 
-import files.payload;
+import files.payLoad;
 import io.restassured.path.json.JsonPath;
 
 public class ComplexJsonParse {
 
     public static void main (String[] args){
 
-        JsonPath js = new JsonPath(payload.CoursePrice());
+        JsonPath js = new JsonPath(payLoad.CoursePrice());
 
         // 1. Print No of Courses returned by API
        int count =  js.getInt("courses.size()");
